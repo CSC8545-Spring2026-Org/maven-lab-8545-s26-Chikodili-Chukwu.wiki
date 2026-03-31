@@ -10,4 +10,35 @@ PART 2: Number 2a:
 
 PART 2: Number 3
 a. My build was successful
-b.
+b. The compiled code (.class files) are located in the target/classes directory
+C. There is 1 compiled source class in target/classes and 1 compiled test class in target/test-classes. This is what I expected based on the project structure.
+d. /bin/sh /Applications/IntelliJ IDEA.app/Contents/plugins/maven/lib/maven3/bin/mvn -Didea.version=2025.3.1.1 -Dmaven.ext.class.path=/Applications/IntelliJ IDEA.app/Contents/plugins/maven/lib/maven-event-listener.jar -Djansi.passthrough=true -Dstyle.color=always -Dmaven.repo.local=/Users/chikodilichukwu/.m2/repository compile -f pom.xml
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/Applications/IntelliJ%20IDEA.app/Contents/plugins/maven/lib/maven3/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< edu.studio:maven-lab >------------------------
+[INFO] Building maven-lab 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ maven-lab ---
+[INFO] skip non existing resourceDirectory /Users/chikodilichukwu/Documents/GitHub/maven-lab-8545-s26-Chikodili-Chukwu/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ maven-lab ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.198 s
+[INFO] Finished at: 2026-03-31T16:43:12-04:00
+[INFO] ------------------------------------------------------------------------
+
+4. After running Maven clean again, the target directory is empty because all previously generated build files and artifacts were removed.
+5. a: Yes. Maven recompiled 1 source file into target/classes and 1 test source file into target/test-classes.
+b) Yes. The tests passed successfully.
+c): One test was run: edu.studio.sample.SampleTest.
+d): The plugins shown in the console output were the Maven Resources Plugin, Maven Compiler Plugin, and Maven Surefire Plugin
