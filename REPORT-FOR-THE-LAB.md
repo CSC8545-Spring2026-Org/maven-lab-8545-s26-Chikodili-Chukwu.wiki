@@ -41,4 +41,13 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 5. a: Yes. Maven recompiled 1 source file into target/classes and 1 test source file into target/test-classes.
 b) Yes. The tests passed successfully.
 c): One test was run: edu.studio.sample.SampleTest.
-d): The plugins shown in the console output were the Maven Resources Plugin, Maven Compiler Plugin, and Maven Surefire Plugin
+d): The plugins shown in the console output were the Maven Resources Plugin, Maven Compiler Plugin, and Maven Surefire Plugin.
+
+6a). The final output of the package phase is target/maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar.
+b) The Maven Assembly Plugin was invoked to produce the final output. [ The Maven Assembly Plugin was invoked to produce the final output.INFO] --- assembly:3.8.0:single (default) @ maven-lab ---
+c) The maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar file contains the compiled application classes, package structure, metadata such as META-INF, and all required dependency libraries. Yes, this is what I expected because the jar-with-dependencies includes everything needed to run the application.
+
+7 b)  output : Hello Maven
+
+In this lab, I learned how to use Maven to manage and build a Java project. I learned how to run different phases of the Maven build lifecycle, including clean, compile, test, and package. I also learned how Maven organizes compiled files and how to generate a JAR file with dependencies. Finally, I learned how to run a Java application from the command line using the packaged JAR file.
+
